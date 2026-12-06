@@ -1,0 +1,80 @@
+{
+  "release": "v20260703",
+  "month_source_rows": {
+    "2026-03": 9841378,
+    "2026-04": 10424730,
+    "2026-05": 11687376,
+    "2026-06": 11694072
+  },
+  "source_rows": 43647556,
+  "feature_and_label_bounds_end_exclusive": {
+    "train": [
+      "2026-03-04",
+      "2026-03-18",
+      "2026-04-01",
+      "2026-04-29"
+    ],
+    "test": [
+      "2026-05-04",
+      "2026-05-18",
+      "2026-06-01",
+      "2026-06-29"
+    ]
+  },
+  "eligible_candidates": {
+    "train_candidates": 83517,
+    "test_candidates": 102084
+  },
+  "source_gsc_positive_rows": 15764480,
+  "clean_gsc_positive_page_days": 15762435,
+  "training_pages": 70222,
+  "test_pages": 12511,
+  "training_clients": 28,
+  "test_clients": 7,
+  "test_base_rate": 0.674446,
+  "rule": {
+    "average_precision": 0.787007,
+    "roc_auc": 0.672638,
+    "precision_at_50": 0.88,
+    "precision_at_100": 0.88,
+    "precision_at_200": 0.87
+  },
+  "logistic": {
+    "average_precision": 0.815035,
+    "roc_auc": 0.694875,
+    "precision_at_50": 0.9,
+    "precision_at_100": 0.94,
+    "precision_at_200": 0.945
+  },
+  "logistic_minus_rule_average_precision_cluster_bootstrap_95": [
+    -0.018697,
+    0.05513
+  ],
+  "coefficients": {
+    "log_impressions": 0.212296,
+    "log_clicks": -0.520921,
+    "ctr": -0.074849,
+    "weighted_position": -0.117318,
+    "active_days": -0.122628,
+    "momentum": -0.71232,
+    "log_page_age": 0.088294
+  },
+  "top100_proxy_negatives": 6,
+  "prior_impression_buckets": [
+    {
+      "bucket": "[100.0, 500.0)",
+      "pages": 6861,
+      "rate": 0.689112
+    },
+    {
+      "bucket": "[500.0, 2000.0)",
+      "pages": 3501,
+      "rate": 0.678092
+    },
+    {
+      "bucket": "[2000.0, inf)",
+      "pages": 2149,
+      "rate": 0.621685
+    }
+  ]
+}
